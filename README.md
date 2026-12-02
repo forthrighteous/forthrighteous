@@ -6,3 +6,5 @@
 <p align="center">
   <img src="https://file.garden/aXu9FpkcPAJchg9c/Pixels/Red/uvv9vk.gif"> sign my <a href="https://zomst.atabook.org">新book</a> ૮ Ꮚ◞ ˔ ◟Ꮚა
 </p>
+
+$\color[HTML]{BC9DBD}\text{uuf}$
